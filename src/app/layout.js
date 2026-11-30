@@ -44,7 +44,7 @@ export default function RootLayout({ children }) {
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-WZFSJG5S');`,
+})(window,document,'script','dataLayer','GTM-M59RNJZH');`,
           }}
         />
         <meta
@@ -65,7 +65,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <body suppressHydrationWarning={true}>
         <noscript>
           <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-WZFSJG5S"
+            src="https://www.googletagmanager.com/ns.html?id=GTM-M59RNJZH"
             height="0"
             width="0"
             style={{ display: "none", visibility: "hidden" }}

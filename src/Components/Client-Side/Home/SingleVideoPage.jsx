@@ -2,7 +2,7 @@ export default function SingleVideoPage() {
   return (
     <div className="w-full  md:pt-20 bg-white flex items-center justify-center">
       <video
-        src="https://res.cloudinary.com/ddhxxqkpc/video/upload/v1784756848/Landscape_1_pmyqe7.mp4"
+        src="https://res.cloudinary.com/dbfxackqf/video/upload/v1796057431/WhatsApp_Video_2026-11-30_at_9.43.52_PM.mp4"
         controls
         autoPlay
         loop
